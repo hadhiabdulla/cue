@@ -87,3 +87,17 @@ Built with AI development assistance. The code, tests and documentation here
 were written by an AI assistant working under the submitting student's
 direction. He set the goal and the scope, chose what the app should do, and owns
 the submission. Nothing in this repository is presented as hand-written code.
+
+## Demo
+
+`demo/cue-demo.mp4` is a walkthrough of the app: 2:05, silent, 1280x720.
+
+It is generated rather than recorded by hand. `demo/render_video.py` captures the
+six screenshots in `demo/screenshots/` from the live app and assembles them into
+the video with drawn title, problem and closing cards. Running the script again
+against the deployed app reproduces the same video.
+
+To be plain about what you are watching: it is a scripted capture of the real app
+working on real input, not a screen recording of a person using it. Every screen
+in it is the app itself, and the cards, the schedule and the forecast come from
+the code in this repository rather than from a mock-up.
